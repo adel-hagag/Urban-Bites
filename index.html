@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="./css/normalize.css">
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <link rel="stylesheet" href="./css/main.css">
+    <link rel="shortcut icon" href="./images/1.jpg" type="image/x-icon">
+    <title>Urban Bites</title>
+</head>
+<body>
+
+<header>
+  
+<nav style="background-color: #E5E5E5;" class="navbar navbar-expand-lg fixed-top" >
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#">
+        <img src="./images/1.jpg" class="img-fluid ms-3" alt="">
+           <h1 class="h3 ms-3 main-color"><b>Urban Bite</b> </h1>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" href="#">Home</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#">About Us</a>
+        </li>
+
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Menu
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#">PIZZA</a></li>
+            <li><a class="dropdown-item" href="#">BURGER</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#">HEALYHY SALAD</a></li>
+            <li><a class="dropdown-item" href="#">MEALS</a></li>
+            <li><a class="dropdown-item" href="#">CRISPY CHECKEN</a></li>
+            <li><a class="dropdown-item" href="#">MORE...</a></li>
+          </ul>
+        </li>
+
+          <li class="nav-item">
+          <a class="nav-link" href="#">About Us</a>
+        </li>
+
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button type="button" class="btn bg-color btn-search">Search</button>
+        
+        <!-- Button trigger modal -->
+        <button id="login" type="button" class="btn btn-outline-main-color btn-login ms-2 " data-bs-toggle="modal" data-bs-target="#exampleModal">
+         Login
+        </button>
+
+      </form>
+    </div>
+  </div>
+</nav>
+
+<div id="carouselExampleCaptions" class="carousel slide position-relative" data-bs-interval="2000" data-bs-ride="carousel" >
+  
+  <div class="carousel-inner">
+
+    <div class="carousel-item active">
+      <img src="./images/2.jpg" class="d-block w-100 " alt="...">
+      <div class="carousel-caption  d-md-block">
+        <h5>PIZZA</h5>
+        <p>That pizza 🍕 was absolutely amazing! We couldn't get enough.</p>
+        <button class="btn text-white px-3 py-2">Call Us</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="./images/4.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption  d-md-block">
+        <h5>BURGER</h5>
+        <p>We had such a great time with that burger 🍔! Juicy and perfect.</p>
+         <button class="btn text-white px-3 py-2">Call Us</button>
+      </div>
+    </div>
+
+    <div class="carousel-item">
+      <img src="./images/9.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption  d-md-block">
+        <h5>SALAD</h5>
+        <p>That salad was surprisingly amazing 🥗! Who knew healthy could taste this good?</p>
+         <button class="btn text-white px-3 py-2">Call Us</button>
+      </div>
+    </div>
+
+        <div class="carousel-item">
+      <img src="./images/6.jpg" class="d-block w-100" alt="...">
+      <div class="carousel-caption  d-md-block">
+        <h5>CHECKEN</h5>
+        <p>Didn't expect chicken to taste this good 🍗 healthy and delicious in one bite!.</p>
+         <button class="btn text-white px-3 py-2">Call Us</button>
+      </div>
+    </div>
+
+  </div>
+  
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="3" aria-label="Slide 4"></button>
+  </div>
+
+</div>
+
+<div class="icons-social d-flex flex-column">
+  <div class="icon">
+   <a href="#"> <i class="fa-brands fa-facebook-f"></i></a>
+  </div>
+  <div class="icon">
+    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+  </div>
+  <div class="icon">
+    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+  </div>
+  <div class="icon">
+    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+  </div>
+  <div class="icon">
+   <a href="#"> <i class="fa-brands fa-linkedin"></i></a>
+  </div>
+</div>
+</header>
+
+<section>
+  
+  <div class="sec-one">
+  <div class="ms-3">
+    <h2 class="main-color fa-bold pt-3">Welcome</h2>
+  <p class="text-white fw-normal">Welcome to Urban Bite - Step into a world of gourmet fast food crafted with passion, percision, and premium ingredients. Whether you're craving a juicy burger, artisanal pizza, or a fresh vibrant salad __ we 
+     have redefined fast dining to offer you elegance flavor, and comfort in every bite. Sit back, relax, and let us serve you excellence __ fast.</p>
+  <button class="btn bg-color px-3 py-2 mb-3 text-white">Learn More</button>
+  </div>
+</div>
+<hr>
+<div class="title">
+  <h3 class="h2 text-white"><i>The Most Famous Dishes In Our Restaurant</i> </h3>
+</div>
+
+<div class="accordion accordion-flush mt-4" id="accordionFlushExample">
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseOne" aria-expanded="false" aria-controls="flush-collapseOne">
+        Fried Chicken
+      </button>
+    </h2>
+    <div id="flush-collapseOne" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">A crispy and flavorful meal made with tender chicken pieces, seasoned with special herbs and spices, coaled in crunchy crust. Perfectly fried and served hot with fries, coleslaw, or your favourite souce.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed border border-light" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseTwo" aria-expanded="false" aria-controls="flush-collapseTwo">
+        Types Of Salad
+      </button>
+    </h2>
+    <div id="flush-collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">Enjoy a variety of fresh and flavorful salads made with hand-picked ingredients. Choose from classic salad, fresh garden salad, tangy Greek salad with olives and fela, or creamy coleslaw perfect as a healthy meal.</div>
+    </div>
+  </div>
+  <div class="accordion-item">
+    <h2 class="accordion-header">
+      <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#flush-collapseThree" aria-expanded="false" aria-controls="flush-collapseThree">
+        Types Of Pizza
+      </button>
+    </h2>
+    <div id="flush-collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionFlushExample">
+      <div class="accordion-body">iscover a range of deliciouse pizzas to satisfy every craving. From the classic Margheritta with fresh basil and mozzarella, to pepperoni loaded with spicy slices, to BBQ chicken with tangy souce, or veggie pizza toped with colorful vegetables.Hot ,cheesy,and freshly backed every time.</div>
+    </div>
+  </div>
+</div>
+
+<hr>
+<h4 class="trans"><i>Translate from Arabic to English</i></h4>
+<div class="sec-trans">
+ <div class="ms-3 pt-3">
+   <h5 class="h3 text-white">Write And Translate    <span class="main-color" >Press Here</span></h5>
+ <button type="button" class="btn mb-4 bg-color px-3 py-2 mb-3 text-white d-block" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+  Copy
+</button>
+  <textarea rows="5" cols="200" class="text-area rounded mb-3" placeholder="  translate:" id="copy"></textarea>
+ </div>
+</div>
+
+<hr>
+
+<h4 class="trans"><i>Translate from Arabic to  Frensh</i></h4>
+<div class="sec-trans">
+ <div class="ms-3 pt-3">
+   <h5 class="h3 text-white">Write And Translate    <span class="main-color" >Press Here</span></h5>
+  <button type="button" class="btn mb-4 bg-color px-3 py-2 mb-3 text-white d-block" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+  Copy
+</button>
+  <textarea rows="5" cols="200" class="text-area rounded mb-3" placeholder="  translate:" id="copy"></textarea>
+ </div>
+</div>
+<hr>
+
+ <h4 class="trans"><i>Translate from Arabic to German</i></h4>
+
+<div class="sec-trans">
+ <div class="ms-3 pt-3">
+   <h5 class="h3 text-white">Write And Translate    <span class="main-color" >Press Here</span></h5>
+  <button type="button" class="btn mb-4 bg-color px-3 py-2 mb-3 text-white d-block" data-bs-toggle="modal" data-bs-target="#staticBackdrop">
+  Copy
+</button>
+  <textarea rows="5" cols="200" class="text-area rounded mb-3" placeholder="  translate:" id="copy"></textarea>
+ </div>
+</div>
+<hr>
+
+<div style="background-image: url(./images/11.jpg); background-position: center; background-size: cover;
+background-attachment: fixed; background-repeat: no-repeat ; height: 350px;   " >
+</div>
+
+</section>
+
+<section class="sec-dishes">
+  <h4 class="trans mt-5"><i>..Popular Dishes in our Restaurant..</i></h4>
+
+<div class="container">
+  <div class="row g-5 justify-content-center ">
+
+    <div class="col-md-12 col-lg-4 ">
+  <div  class="card mt-5 card-dish position-relative shadow-lg h-90"  >
+  <img src="./images/15.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>SALAD</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text"> Fresh garden vegetables mixed with herbs, olives,  and feta cheese create a refreshing
+  salad Choice.</p>
+  </div>
+</div>
+</div>
+
+  <div class="col-md-12 col-lg-4 ">
+  <div class="card mt-5 card-dish position-relative shadow-lg h-90" >
+  <img src="./images/13.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>PIZZA</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text">  Delicious pizza topped with mozzarella, tomatoes, and fresh basil, baked until crust isgoldencrisp.</p>
+ </div>
+</div>
+</div>
+
+  <div class="col-md-12 col-lg-4 ">
+  <div class="card mt-5 card-dish position-relative shadow-lg h-90" >
+  <img src="./images/16.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>CHICKEN</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text">
+                                Juicy chicken marinated with spices, grilled to perfection, and served hot with
+                                flavorful
+                                dipping sauce.
+                            </p>
+ </div>
+</div>
+</div>
+
+  <div class="col-md-12 col-lg-4">
+  <div class="card mt-5 card-dish position-relative shadow-lg h-90" >
+  <img src="./images/18.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>MEALS</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text">
+                                Wholesome meals combining rice, meat, and vegetables served with sauces, offering
+                                comforting
+                                flavor for everyday dining.
+                            </p>
+ </div>
+</div>
+</div>
+
+  <div class="col-md-12 col-lg-4 ">
+  <div class="card mt-5 card-dish position-relative shadow-lg h-90" >
+  <img src="./images/19.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>FRIEDES</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text">
+                                Crispy golden fried potatoes seasoned with salt and herbs, served hot and crunchy
+                                alongside
+                                many
+                                favorite dishes.
+                            </p>
+ </div>
+</div>
+</div>
+
+  <div class="col-md-12 col-lg-4 ">
+  <div class="card mt-5 card-dish position-relative shadow-lg h-90" >
+  <img src="./images/20.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>SHAWERMA</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text">
+                                Tender slices of marinated meat grilled on rotating spit, wrapped in bread, with sauces,
+                                pickles, and vegetables.
+                            </p>
+ </div>
+</div>
+</div>
+
+  <div class="col-md-12 col-lg-4 ">
+  <div class="card mt-5 card-dish position-relative shadow-lg h-90" >
+  <img src="./images/21.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>MEAT</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text">
+                                Succulent grilled meat prepared with spices, herbs, and sauces, delivering juicy texture
+                                and
+                                smoky flavor every bite.
+                            </p>
+ </div>
+</div>
+</div>
+
+  <div class="col-md-12 col-lg-4  mb-5">
+  <div class="card card-dish mt-5 mb-100 position-relative shadow-lg h-90" >
+  <img src="./images/22.jpg" class="card-img-top p-2 rounded rounded-top-2" alt="...">
+  <div class="card-body">
+    <h5 class="card-title"><i>PASTRIE</i></h5>
+    <button class="btn mb-4 bg-color px-4 py-2 mb-3 text-white position-absolute end-0">SHOW</button>
+    <p class="card-text">
+                                Flaky pastries filled with cheese, meat, or sweet cream, baked until golden, offering
+                                crispy
+                                texture and delicious taste.
+                            </p>
+ </div>
+</div>
+</div>
+
+  </div>
+</div>
+
+<div class="w-100" style="background-image: url(./images/11.jpg); background-position: center; background-size: cover;
+background-attachment: fixed; background-repeat: no-repeat ; height: 350px;   " >
+</div>
+
+<hr>
+</section>
+
+<section class="sec-thanks">
+  <h4 class="trans mt-5"><i>..Thanks For..</i></h4>
+
+<div class="container">
+    <div class="row ">
+
+        <div class="col-md-6 col-lg-4  mb-5">
+            <div class="custom-card text-white p-4" style="background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('./images/23.jpg');">
+                <div class="info position-absolute">
+                  <p class="mb-1 italic-text">All Thanks And Appreciation</p>
+                <p class="small">🕗 June 22, 2023</p>
+                </div>
+                
+                <div class="image-ellipse">
+                    <img src="./images/23.jpg" class="rounded-5 border border-2 object-fit-cover me-3" width="70" height="90">
+                    <div class="mt-1">
+                        <h6 class="mb-0">Eng.Salem Mohamed</h6>
+                        <small class="text-light"><i>Director Of UI/UX</i></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="col-md-6 col-lg-4  mb-5">
+            <div class="custom-card text-white p-4" style="background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('./images/30.jpg');">
+                <div class="info position-absolute">
+                  <p class="mb-1 italic-text">All Thanks And Appreciation</p>
+                <p class="small">🕗 June 22, 2023</p>
+                </div>
+                
+                <div class="image-ellipse">
+                    <img src="./images/30.jpg" class="rounded-5  border border-2 object-fit-cover me-3" width="70" height="90">
+                    <div class="mt-1">
+                        <h6 class="mb-0">Eng.Mohamed llady</h6>
+                        <small class="text-light"><i>Content Creator</i></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+         <div class="col-md-6 col-lg-4  mb-5">
+            <div class="custom-card text-white p-4" style="background-image: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('./images/31.jpg');">
+                <div class="info position-absolute">
+                  <p class="mb-1 italic-text">All Thanks And Appreciation</p>
+                <p class="small">🕗 June 22, 2023</p>
+                </div>
+                
+                <div class="image-ellipse">
+                    <img src="./images/31.jpg" class="rounded-5 border border-2 object-fit-cover me-3" width="70" height="90">
+                    <div class="mt-1">
+                        <h6 class="mb-0">Eng.Amagad Fathy</h6>
+                        <small class="text-light"><i>Web Developer</i></small>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        </div>
+</div>
+</section>
+
+<section class="sec-news">
+  <h6 class="h3 title-news"><i>Restaurant News</i> </h6>
+
+  <div class="container">
+    <div class="row">
+
+  <div class="col-md-12 ">
+
+  <div class="card mb-5 card-prodcast d-flex flex-md-row flex-column  shadow-lg overflow-hidden">
+
+    <div class="info-prodcast p-4 order-2 order-md-1 ">
+      <h4 class="h2 main-color"><i>Podcast Title</i></h4>
+      <small>Mon.May 25th 2020</small>
+           <p class="mt-4">
+            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation And Renewal In 
+             Every Detail Of Our Dishes And Services. We Are Always Keen To Provide Everything New For Lovers 
+              Of Distinctive Taste, From Seasonal Dishes Made With The Finest Fresh Ingredients, To The Special 
+               Offers We Constantly Prepare For You To Enjoy A Unique And Unforgettable Experience. Follow Our 
+                News Section To Stay Up-To-Date On The Latest Updates, Whether It’s New Recipes, Special Events, 
+                 Or Innovative Product Launches That Suit All Tastes. We Are Here To Share Our Passion For Food And 
+             Provide You With An Exceptional Experience With Every Visit And Every Dish.
+          </p>
+
+      <div class="mt-2">
+        <button class="btn bg-color me-2 text-white">🎙️Podcast</button>
+        <button class="btn bg-color me-2 text-white">🕗 43 mins</button>
+        <button class="btn bg-color text-white">▶️Play Episode</button>
+      </div>
+    </div>
+
+    
+ <div class="image-big me-2 order-1 order-md-2 overflow-hidden w-100">
+     <div class="image-prodcast  "
+      style="background-image:url('./images/24.jpg');">
+    </div>
+ </div>
+  </div>
+  </div>
+
+<div class="col-md-12">
+
+  <div class="card mb-5 card-prodcast d-flex flex-md-row flex-column shadow-lg overflow-hidden">
+
+
+      <div class="image-big image-two ms-2 order-1 order-md-1 overflow-hidden w-100">
+     <div class="image-prodcast  "
+      style="background-image:url('./images/25.jpg');">
+    </div>
+ </div>
+
+    <div class="info-prodcast two p-4 order-2 order-md-2 ">
+      <h4 class="h2 main-color"><i>Podcast Title</i></h4>
+      <small>Mon.May 25th 2020</small>
+           <p class="mt-4 p-two">
+           In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation And Renewal In Every Detail Of Our Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of Distinctive Taste, From Seasonal Dishes Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For You To Enjoy A Unique And Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest Updates, Whether It’s New Recipes, Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To Share Our Passion For Food And Provide You With An Exceptional Experience With Every Visit And Every Dish.
+          </p>
+
+      <div class="mt-2">
+        <button class="btn bg-color me-2 text-white">🎙️Podcast</button>
+        <button class="btn bg-color me-2 text-white">🕗 43 mins</button>
+        <button class="btn bg-color text-white">▶️Play Episode</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="col-md-12">
+
+  <div class="card mb-5 card-prodcast d-flex flex-md-row flex-column  shadow-lg overflow-hidden">
+
+    <div class="info-prodcast p-4 order-2 order-md-1 ">
+      <h4 class="h2 main-color"><i>Podcast Title</i></h4>
+      <small>Mon.May 25th 2020</small>
+           <p class="mt-4">
+            In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation And Renewal In 
+             Every Detail Of Our Dishes And Services. We Are Always Keen To Provide Everything New For Lovers 
+              Of Distinctive Taste, From Seasonal Dishes Made With The Finest Fresh Ingredients, To The Special 
+               Offers We Constantly Prepare For You To Enjoy A Unique And Unforgettable Experience. Follow Our 
+                News Section To Stay Up-To-Date On The Latest Updates, Whether It’s New Recipes, Special Events, 
+                 Or Innovative Product Launches That Suit All Tastes. We Are Here To Share Our Passion For Food And 
+             Provide You With An Exceptional Experience With Every Visit And Every Dish.
+          </p>
+
+      <div class="mt-2">
+        <button class="btn bg-color me-2 text-white">🎙️Podcast</button>
+        <button class="btn bg-color me-2 text-white">🕗 43 mins</button>
+        <button class="btn bg-color text-white">▶️Play Episode</button>
+      </div>
+    </div>
+
+    
+     <div class="image-big me-2 order1 order-md-2 overflow-hidden w-100">
+     <div class="image-prodcast  "
+      style="background-image:url('./images/19.jpg');">
+    </div>
+ </div>
+
+  </div>
+</div>
+
+<div class="col-md-12">
+
+  <div class="card mb-5 card-prodcast d-flex flex-md-row flex-column shadow-lg overflow-hidden">
+
+
+     <div class="image-big image-two ms-2 order-1 order-md-1 overflow-hidden w-100">
+     <div class="image-prodcast  "
+      style="background-image:url('./images/20.jpg');">
+    </div>
+ </div>
+
+    <div class="info-prodcast two p-4 order-2 order-md-2 ">
+      <h4 class="h2 main-color"><i>Podcast Title</i></h4>
+      <small>Mon.May 25th 2020</small>
+           <p class="mt-4 p-two">
+           In Our Kitchen, Passion Doesn’t Stop At Taste Alone; It Extends To Include Innovation And Renewal In Every Detail Of Our Dishes And Services. We Are Always Keen To Provide Everything New For Lovers Of Distinctive Taste, From Seasonal Dishes Made With The Finest Fresh Ingredients, To The Special Offers We Constantly Prepare For You To Enjoy A Unique And Unforgettable Experience. Follow Our News Section To Stay Up-To-Date On The Latest Updates, Whether It’s New Recipes, Special Events, Or Innovative Product Launches That Suit All Tastes. We Are Here To Share Our Passion For Food And Provide You With An Exceptional Experience With Every Visit And Every Dish.
+          </p>
+
+      <div class="mt-2">
+        <button class="btn bg-color me-2 text-white">🎙️Podcast</button>
+        <button class="btn bg-color me-2 text-white">🕗 43 mins</button>
+        <button class="btn bg-color text-white">▶️Play Episode</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="row">
+
+        <div class="col-md-6 col-lg-3">
+
+          <div class="card card-link d-flex align-items-center  justify-content-center shadow-lg p-2">
+            <h5 style="color: #708090;" ><i>Subscribe Now</i></h5>
+            <div class="image-social" >
+              <img src="./images/26.jpg" class="img-fluid" alt="">
+            </div>
+            <a class="mb-3 mt-3" href="#">Go To Link</a>
+          </div>
+
+        </div>
+
+          <div class="col-md-6 col-lg-3">
+
+          <div class="card card-link d-flex align-items-center  justify-content-center shadow-lg p-2">
+            <h5 style="color: #708090;" ><i>Subscribe Now</i></h5>
+            <div class="image-social" >
+              <img src="./images/27.jpg" class="img-fluid" alt="">
+            </div>
+            <a class="mb-3 mt-3" href="#">Go To Link</a>
+          </div>
+
+        </div>
+
+  <div class="col-md-6 col-lg-3">
+
+          <div class="card card-link d-flex align-items-center  justify-content-center shadow-lg p-2">
+            <h5 style="color: #708090;" ><i>Subscribe Now</i></h5>
+            <div class="image-social" >
+              <img src="./images/28.jpg" class="img-fluid" alt="">
+            </div>
+            <a class="mb-3 mt-3" href="#">Go To Link</a>
+          </div>
+
+        </div>
+
+  <div class="col-md-6 col-lg-3">
+
+          <div class="card card-link d-flex align-items-center  justify-content-center shadow-lg p-2">
+            <h5 style="color: #708090;" ><i>Subscribe Now</i></h5>
+            <div class="image-social" >
+              <img src="./images/29.jpg" class="img-fluid" alt="">
+            </div>
+            <a class="mb-3 mt-3" href="#">Go To Link</a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+</section>
+
+
+<footer style="background-color: #708090;" class="footer">
+
+
+<div class="container">
+  <div class="row">
+
+<div class="col-md-4">
+
+<div class="card-footer">
+     <div>
+       <div class="img-footer">
+        <img src="./images/1.jpg" class="img-fluid" alt="">
+      </div>
+      <h3 class="title-footer"><i>Good Company</i></h3>
+   </div>
+
+<div class="details-footer">
+  <p>Tel: 000-000-000</p>
+  <p class="p2">Address: EGYPT</p>
+  <p class="p3">Fax: 000-000-000</p>
+</div>
+</div>
+    </div>
+
+ <div class="col-md-4">
+
+<div class="card-footer">
+     <div>
+       <div class="img-footer">
+        <img src="./images/1.jpg" class="img-fluid" alt="">
+      </div>
+      <h3 class="title-footer"><i>Important Links</i></h3>
+   </div>
+
+<div class="details-footer me-3 mb-3">
+  <p class="pag-one">Visit Us</p>
+  <p class="p2">Take A Look</p>
+  <p class="p3">Your Health Is More Important</p>
+</div>
+</div>
+    </div>
+
+
+ <div class="col-md-4">
+
+<div class="card-footer">
+     <div>
+       <div class="img-footer">
+        <img src="./images/1.jpg" class="img-fluid" alt="">
+      </div>
+      <h3 class="title-footer ms-2"><i>Vision</i></h3>
+   </div>
+
+<div class="details-footer ms-3">
+  <p>Services For All</p>
+  <p class="p2">Provide Best Services</p>
+  <p class="p3">You Will Be Better Than Before</p>
+</div>
+</div>
+    </div>
+
+
+<hr>
+
+<h3 class="h2 main-color end mb-3">© 2025 FoodExpress. All Rights Reserved. Designed By Eng/ Adel Hagag</h3>
+
+  </div>
+</div>
+</footer>
+
+
+
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title fs-5" id="exampleModalLabel">Log in</h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+
+        <div class="mb-3">
+          <label class="form-label" for="mail"  >Email address</label>
+        <input class="form-control" id="mail" type="email" placeholder="Enter your email">
+        </div>
+
+      <div class="w-100 mb-4">
+          <label class=" form-label" for="pass" >password</label>
+         <input id="pass" class="form-control" placeholder="****"  type="password" >
+      </div>
+
+        <div>
+          <input type="checkbox" id="me">
+        <label for="me">Remember me</label>
+        </div>
+
+      </div>
+      <div class="modal-footer">
+        
+        <button  class="btn bg-color w-100" data-bs-dismiss="modal">Log in</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Button trigger modal -->
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h1 class="modal-title main-color fs-5" id="staticBackdropLabel"><i>Restaurant</i></h1>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        the message copied
+      </div>
+      <div class="modal-footer">
+        <button type="button" data-bs-dismiss="modal" class="btn btn-ok bg-black text-white">Ok</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
